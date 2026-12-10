@@ -53,3 +53,7 @@ footer a { color: var(--muted); }
   .features, .gallery { grid-template-columns: 1fr; }
   nav a { margin-left: 12px; }
 }
+table.data { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+table.data th, table.data td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+table.data th { background: var(--ink-2); }
+table.data td { color: var(--muted); }

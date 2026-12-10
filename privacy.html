@@ -18,10 +18,19 @@
 
   <article class="doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Envelo VR Email Client (com.envelo.mail) · Effective date: December 7, 2026 · Publisher: Anwar Studio Official</p>
+    <p class="meta">Envelo VR Email Client (com.envelo.mail) · Effective date: December 10, 2026 · Publisher: Anwar Studio Official</p>
 
     <h2>In short</h2>
-    <p>Envelo is an email app that connects your headset directly to your own email provider. It has no account system, no analytics, no advertising and no third-party tracking libraries. The developer runs no server for the app and never receives your email, your passwords or any information about how you use the app. Nothing is sold or shared with anyone.</p>
+    <p>Envelo is an email app that connects your headset directly to your own email provider. It has no account system, no analytics, no advertising and no third-party tracking libraries. The developer runs no server for the app and never receives your email, your passwords or any information about how you use the app. The only user data the app processes outside your mail is the in-app purchase information described below, which comes from Meta. Nothing is sold, and nothing is used for advertising.</p>
+
+    <h2>Summary of the data the app processes</h2>
+    <table class="data">
+      <tr><th>Data</th><th>Why it is used</th><th>Where it is kept</th></tr>
+      <tr><td>Email account settings and password (encrypted)</td><td>To sign in to your own mail servers</td><td>Only on your headset</td></tr>
+      <tr><td>Copies of your messages and opened attachments</td><td>To show your mail quickly and offline</td><td>Only on your headset</td></tr>
+      <tr><td>Date the app was first opened</td><td>To count the 7-day trial</td><td>Only on your headset</td></tr>
+      <tr><td>In-app purchase information from Meta (product ID, purchase status, purchase token)</td><td>To check whether you own the full version and to confirm a new purchase to Meta</td><td>Only a yes/no "full version owned" flag is saved, on your headset</td></tr>
+    </table>
 
     <h2>Your email accounts</h2>
     <p>When you add an account, Envelo connects directly from your headset to the mail servers of your email provider (IMAP to read mail, SMTP to send it). Your provider's own privacy policy applies to the mail it stores and delivers.</p>
@@ -51,14 +60,28 @@
     <h2>Notifications</h2>
     <p>If you allow notifications, Envelo checks your accounts for new mail about every 15 minutes in the background, connecting only to your own mail servers. A notification shows the sender, subject and the beginning of new messages. You can turn notifications off in the app's Settings or in the headset's settings.</p>
 
-    <h2>Free trial and purchase</h2>
-    <p>The app records on your headset the date it was first opened, to count the 7-day trial after which it shows a support reminder. The full version is sold and processed by Meta through the Meta Horizon Store; the app only asks Meta whether your account owns it, and remembers the answer on the headset. Envelo never sees your payment details. Meta's own privacy policy applies to purchases.</p>
+    <h2>Free trial</h2>
+    <p>The app records on your headset the date it was first opened, to count the 7-day trial after which it shows a support reminder. This date never leaves the headset.</p>
+
+    <h2>In-app purchases (Meta Horizon Store)</h2>
+    <p>The optional full version ("Envelo Full Unlock") is an in-app purchase sold and processed by Meta through the Meta Horizon Store, using Meta's in-app purchase service. Envelo never sees your payment details, card number, billing address or Meta account password.</p>
+    <p><strong>What data the app receives.</strong> When the app starts, and when you choose to buy, the app asks Meta about purchases for your Meta account in this app. Meta returns, for each purchase: the product ID (envelo_full_unlock), the purchase status, whether the purchase has been acknowledged, and a purchase token. Meta links this request to your Meta account on its side; the app does not read your name, email address or Meta user ID.</p>
+    <p><strong>How the app uses it.</strong> The product ID and status are used only to decide whether to unlock the full version, which removes the support reminder. The purchase token is used only once, to acknowledge (confirm) a new purchase to Meta, as Meta requires; it is not saved. The data is not used for analytics, advertising or profiling, is not combined with your email data, and is not sent to the developer or to anyone other than Meta.</p>
+    <p><strong>What is stored.</strong> After Meta confirms the purchase, the app saves only a yes/no flag "full version owned" in its private storage on your headset, so the unlock also works offline. It is kept until you clear the app's data or uninstall the app.</p>
+    <p><strong>What the developer can see.</strong> Meta provides app developers with sales and payout reports in its developer dashboard, and may show purchase records there (for example the product, date and an app-specific user identifier) for refunds, support and accounting. The developer uses these only for those purposes and does not combine them with any other data.</p>
+    <p>Meta's own privacy policy applies to how Meta processes your purchases: <a href="https://www.meta.com/legal/privacy-policy/">meta.com/legal/privacy-policy</a>.</p>
 
     <h2>Sample mailbox</h2>
     <p>The demo mailbox offered on first launch contains only fictional messages built into the app. It connects to nothing.</p>
 
     <h2>Deleting your data</h2>
-    <p>Removing an account in Settings deletes its stored mail, attachments and password from the headset. Uninstalling the app removes all of its data. Mail on your provider's servers is not affected by either. Because the developer holds no data about you, there is nothing to request or delete on our side.</p>
+    <p>All data the app stores is on your headset, and you can delete it yourself at any time:</p>
+    <ul>
+      <li><strong>One email account:</strong> remove the account in the app (the X next to it, or Settings). This deletes its stored mail, attachments and password from the headset.</li>
+      <li><strong>Everything:</strong> uninstall Envelo, or clear its data in the headset's settings (Settings, Apps, Envelo, Clear data). This deletes all account settings, passwords, cached mail, the trial date and the "full version owned" flag.</li>
+    </ul>
+    <p>Mail on your provider's servers is not affected by either; your provider's own tools manage it. Your purchase stays in your Meta account, so you can reinstall Envelo and the full version unlocks again.</p>
+    <p><strong>Requesting deletion.</strong> You can also ask us to delete any data about you that we hold, for example purchase records shown to us by Meta or emails you sent us, by writing to <a href="mailto:psopala93@gmail.com?subject=Envelo%20data%20deletion%20request">psopala93@gmail.com</a> with the subject "Envelo data deletion request". We will confirm and complete the deletion within 30 days. Records that Meta keeps of your purchases are part of your Meta account; to have Meta delete them, use Meta's privacy tools in Accounts Center or the contact options in Meta's privacy policy.</p>
 
     <h2>Children</h2>
     <p>Envelo is a general-purpose email client. It is not directed at children under 13 and does not knowingly collect personal information from anyone.</p>
